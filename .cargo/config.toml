@@ -1,0 +1,5 @@
+# Android 15+ 的部分设备使用 16 KiB 宿主页。
+# 此链接参数只约束 Android native ELF 的最大 load-segment page alignment；
+# guest 的 A64 4 KiB/16 KiB/64 KiB 页表语义属于独立的软件 MMU 阶段。
+[target.aarch64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]

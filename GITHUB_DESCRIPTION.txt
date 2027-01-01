@@ -1,0 +1,1 @@
+Experimental Android ARM64 software VM research: ARM64-to-ARM64 native JIT/DBT, software-managed guest state, NVMe storage, modern VirtIO-Net device model, and DiskDepot local virtual-disk management. No root, KVM, Android Hypervisor, or QEMU TCG. Pre-alpha; VirtIO-Net backend is link-down/offline and Windows ARM64 boot is not implemented.
